@@ -82,4 +82,4 @@ podman build --format docker --target test .
 
 `--format docker` keeps `SHELL` and with it pipefail. The test stage builds C and assembler against the NDK, creates an lha archive, imports the Python packages, checks dosfstools, mtools and exfatprogs, runs ruff and yamllint and converts a mermaid block with md2guide.
 
-A pull request from this repository pushes its tested image to `amiga-toolchain-pr`, and merging copies it to the release tags. A fork's pull request only builds. A manual `Images` run on master builds and publishes; `Copy to Docker Hub` copies the release tags.
+A pull request from this repository pushes its tested image to `amiga-toolchain-pr`, and merging copies it to the release tags. A fork's pull request only builds. A manual or weekly `Images` run on master builds and publishes, the weekly one takes in the Fedora package updates; `Copy to Docker Hub` copies the release tags.
